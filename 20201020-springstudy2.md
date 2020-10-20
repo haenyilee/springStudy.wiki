@@ -11,6 +11,9 @@ spring bean
 
 
 ## app.xml
+- DI
+  - prefix : 경로명 
+  - suffix : 확장자
 
 baens - 클래스 등록
 
